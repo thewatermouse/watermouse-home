@@ -2,6 +2,7 @@ User-agent: *
 Disallow: /
 Allow: /privacidade/
 Allow: /termos/
+Allow: /roca-viva/privacidade/
 Allow: /ads.txt
 Allow: /favicon.svg
 Allow: /og-image.png
